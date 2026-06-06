@@ -1,0 +1,5 @@
+# Игнорируем чекпоинты и веса моделей
+local_deepfake_model/
+*.safetensors
+*.pt
+*.bin
